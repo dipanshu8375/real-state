@@ -1,0 +1,287 @@
+/*============================
+    ABOUT HERO
+=============================*/
+
+.about-hero{
+
+    margin-top:80px;
+
+    padding:120px 0;
+
+    background:#0c1d36;
+
+    color:white;
+
+    text-align:center;
+
+}
+
+.about-hero h1{
+
+    font-size:56px;
+
+    margin-bottom:20px;
+
+}
+
+.about-hero p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    color:#ddd;
+
+    line-height:30px;
+
+}
+
+/*============================
+    ABOUT COMPANY
+=============================*/
+
+.about-company{
+
+    padding:100px 0;
+
+}
+
+.about-grid{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:60px;
+
+    align-items:center;
+
+}
+
+.about-image img{
+
+    width:100%;
+
+    border-radius:18px;
+
+}
+
+.about-content span{
+
+    color:#f7b733;
+
+    font-weight:600;
+
+}
+
+.about-content h2{
+
+    font-size:42px;
+
+    margin:20px 0;
+
+    color:#0c1d36;
+
+}
+
+.about-content p{
+
+    color:#666;
+
+    line-height:30px;
+
+    margin-bottom:20px;
+
+}
+
+/*============================
+    MISSION
+=============================*/
+
+.mission{
+
+    padding:100px 0;
+
+    background:#f8f9fb;
+
+}
+
+.mission-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:40px;
+
+}
+
+.mission-card{
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:18px;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+.mission-card i{
+
+    font-size:50px;
+
+    color:#f7b733;
+
+    margin-bottom:20px;
+
+}
+
+.mission-card h3{
+
+    margin-bottom:20px;
+
+    color:#0c1d36;
+
+}
+
+.mission-card p{
+
+    line-height:28px;
+
+    color:#666;
+
+}
+
+/*============================
+    ACHIEVEMENT
+=============================*/
+
+.achievement{
+
+    padding:100px 0;
+
+}
+
+.achievement-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+
+    margin-top:60px;
+
+    text-align:center;
+
+}
+
+.achievement-grid h2{
+
+    font-size:48px;
+
+    color:#f7b733;
+
+}
+
+.achievement-grid p{
+
+    margin-top:10px;
+
+    color:#666;
+
+}
+
+/*============================
+    TEAM
+=============================*/
+
+.team{
+
+    padding:100px 0;
+
+    background:#f8f9fb;
+
+}
+
+.team-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+    margin-top:60px;
+
+}
+
+.team-card{
+
+    background:white;
+
+    padding:25px;
+
+    text-align:center;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.team-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.team-card img{
+
+    width:100%;
+
+    height:320px;
+
+    object-fit:cover;
+
+    border-radius:14px;
+
+}
+
+.team-card h3{
+
+    margin-top:20px;
+
+    color:#0c1d36;
+
+}
+
+.team-card span{
+
+    color:#777;
+
+}
+
+.cta-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0px;
+}
+.cta-container .cta-btn{
+    border: 2px solid black;
+    padding: 10px 28px;
+    border-radius: 25px;
+    background-color: #ffcb54;
+}
+.cta-container .cta-btn{
+    transform:translateY(-3px);
+    background:#ffcb54;
+    box-shadow:0 12px 25px rgba(247,183,51,.35);
+}

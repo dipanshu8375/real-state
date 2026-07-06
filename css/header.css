@@ -1,0 +1,249 @@
+
+/* ==========================
+   Header
+========================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#ffffff;
+    color:#222;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+
+.header{
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+
+    z-index:1000;
+
+    backdrop-filter:blur(14px);
+
+    background:rgba(12,20,36,.78);
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+    transition:.35s ease;
+
+}
+
+/* Optional class to add via JS on scroll */
+
+.header.scrolled{
+
+    background:#071321;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.15);
+
+}
+
+
+/* ==========================
+   Navbar
+========================== */
+
+.header .container{
+
+    height:80px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+/* ==========================
+   Logo
+========================== */
+
+.logo{
+
+    font-size:30px;
+
+    font-weight:700;
+
+    color:#fff;
+
+    cursor:pointer;
+
+    letter-spacing:1px;
+
+}
+
+.logo span{
+
+    color:#f7b733;
+
+}
+
+
+/* ==========================
+   Navigation
+========================== */
+
+nav ul{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:40px;
+
+}
+
+nav ul li{
+
+    position:relative;
+
+}
+
+nav ul li a{
+
+    text-decoration:none;
+
+    color:#fff;
+
+    font-size:16px;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+
+/* Underline Animation */
+
+nav ul li a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:#f7b733;
+
+    transition:.35s;
+
+}
+
+nav ul li a:hover::after{
+
+    width:100%;
+
+}
+
+nav ul li a:hover{
+
+    color:#f7b733;
+
+}
+
+
+/* ==========================
+   CTA Button
+========================== */
+
+.nav-btn{
+
+    padding:12px 28px;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:#f7b733;
+
+    color:#111;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.nav-btn:hover{
+
+    transform:translateY(-3px);
+
+    background:#ffcb54;
+
+    box-shadow:0 12px 25px rgba(247,183,51,.35);
+
+}
+
+
+/* ==========================
+   Mobile Menu Icon
+========================== */
+
+.menu-btn{
+
+    display:none;
+
+    font-size:30px;
+
+    color:white;
+
+    cursor:pointer;
+
+}
+
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:900px){
+
+    nav{
+
+        display:none;
+
+    }
+
+    .nav-btn{
+
+        display:none;
+
+    }
+
+    .menu-btn{
+
+        display:block;
+
+    }
+
+}

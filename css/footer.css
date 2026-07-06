@@ -1,0 +1,151 @@
+
+/*=========================
+    FOOTER
+=========================*/
+
+.footer{
+
+    background:#081321;
+
+    color:white;
+
+    padding:70px 0 20px;
+
+}
+
+.footer-grid{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr 1fr 1fr;
+
+    gap:50px;
+
+    margin-bottom:50px;
+
+}
+
+.footer h3,
+.footer h4{
+
+    margin-bottom:20px;
+
+}
+
+.footer p{
+
+    color:#bbb;
+
+    line-height:28px;
+
+}
+
+.footer ul{
+
+    list-style:none;
+
+}
+
+.footer ul li{
+
+    margin-bottom:12px;
+
+}
+
+.footer ul li a{
+
+    text-decoration:none;
+
+    color:#bbb;
+
+    transition:.3s;
+
+}
+
+.footer ul li a:hover{
+
+    color:#f7b733;
+
+}
+
+.social-icons{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+.social-icons a{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    background:#13233d;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.social-icons a:hover{
+
+    background:#f7b733;
+
+    color:#111;
+
+}
+
+.copyright{
+
+    text-align:center;
+
+    padding-top:20px;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+    color:#999;
+
+}
+
+@media(max-width:992px){
+
+    .service-grid,
+    .testimonial-wrapper,
+    .footer-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .cta h2{
+
+        font-size:34px;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .services,
+    .testimonials,
+    .cta{
+
+        padding:70px 0;
+
+    }
+
+}
